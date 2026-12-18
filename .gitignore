@@ -1,0 +1,21 @@
+# Rust build artifacts
+/target
+
+# Binarios descargados de FFmpeg
+ffmpeg.exe
+ffprobe.exe
+ffplay.exe
+
+# Videos y GIFs (no subir archivos multimedia)
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+*.wmv
+*.flv
+*.m4v
+*.mpg
+*.mpeg
+*.3gp
+*.gif
